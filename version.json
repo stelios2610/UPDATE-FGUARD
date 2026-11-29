@@ -1,12 +1,12 @@
 {
   "changelog": [
-    "One update. HTTPS inspection decrypts only internet traffic. Site-to-site, mail, printers, and RDP keep their own connection.",
-    "Microsoft, Apple, Google, and the banks keep their real certificate. If decryption cannot start, the connection passes through.",
+    "HTTPS inspection waits for the whole site name and sends IPv6 and HTTP/3 web traffic on the LAN back to IPv4. A normal site then shows the firewall certificate.",
+    "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection.",
     "The inspection certificate is a real CA. A camera and the phone that opens its app can be excluded by address.",
     "URL categories no longer include the ad list, and they cannot blackhole Windows or Google names. Signature rules stay on alert unless drop is chosen."
   ],
   "date": "2026-11-29",
-  "sha256": "0728100d8ca1d8893b1cfd52e11236861161e1d2f2ef69313b031c9a6094bff9",
-  "url": "https://github.com/stelios2610/UPDATE-FGUARD/releases/download/v1.0.50/fguard-1.0.50.zip",
-  "version": "1.0.50"
+  "sha256": "8ffbc060386dc8218712db5725121f42c1a4d7b49d31b42f0af31079dcd5daa7",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.51.zip",
+  "version": "1.0.51"
 }
