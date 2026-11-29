@@ -1,12 +1,12 @@
 {
   "changelog": [
-    "HTTPS inspection shows the firewall certificate on a normal site. A missing name is no longer passed through, and HTTP/3 cannot keep an old bypass open.",
+    "URL categories follow the Web Filter. A category turned off there, or a domain set to ALLOW, stays open. Guest networks keep the real certificate.",
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection.",
     "The inspection certificate is a real CA. A camera and the phone that opens its app can be excluded by address.",
     "URL categories no longer include the ad list, and they cannot blackhole Windows or Google names. Signature rules stay on alert unless drop is chosen."
   ],
   "date": "2026-11-29",
-  "sha256": "f70880b4167dcad16e8797713768349103835554fc9f14ce839dc85078bc511e",
-  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.52.zip",
-  "version": "1.0.52"
+  "sha256": "73983513ff16dd2a7c5b7d31088d35493082f23b2f2ca76c5821de744e32222d",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.53.zip",
+  "version": "1.0.53"
 }
