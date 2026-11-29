@@ -1,12 +1,12 @@
 {
   "changelog": [
-    "A blocked site is answered with the firewall address and shown the firewall certificate, so the browser warns that it is not trusted. Sites left open, and the guest network, keep the real certificate.",
+    "Public HTTPS on the main LAN is shown the firewall certificate and opened when that certificate is installed. A Web Filter block is not opened. Google, Microsoft, Apple, the banks, and the guest network keep the real certificate.",
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection.",
     "The inspection certificate is a real CA. A camera and the phone that opens its app can be excluded by address.",
     "URL categories no longer include the ad list, and they cannot blackhole Windows or Google names. Signature rules stay on alert unless drop is chosen."
   ],
   "date": "2026-11-29",
-  "sha256": "0eb7dee7656d3302a6fa168b991afcd93c81501dfaf47f0b37db973038cc284f",
-  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.56.zip",
-  "version": "1.0.56"
+  "sha256": "a7506be65d06df57106689e5572984e645a5165b607e8c0a5ccb684a170b4459",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.57.zip",
+  "version": "1.0.57"
 }
