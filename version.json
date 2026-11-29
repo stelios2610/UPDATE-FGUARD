@@ -9,10 +9,13 @@
     "Optional threat signatures, application identification, HTTPS categories, decrypted antivirus, safer HTTPS bypasses, and policy push. All stay off until enabled.",
     "Optional address groups, rule schedules, VLAN-to-VLAN rules, hit counters, full HA policy sync, Suricata interface choice, signature alert or drop, larger block lists, traffic graphs, and protocol identification. All stay off until enabled.",
     "HTTPS inspection and the saved Spamhaus address list come back after a reboot when they were already enabled.",
-    "HTTPS inspection can skip devices by IPv4 address, so a camera keeps its own cloud connection."
+    "HTTPS inspection can skip devices by IPv4 address, so a camera keeps its own cloud connection.",
+    "HTTPS inspection leaves private networks and site-to-site alone, and the certificate it creates can actually sign sites.",
+    "Signature IPS does not queue RDP or tunnel traffic, and signature rules stay on alert unless drop is chosen.",
+    "URL categories no longer include the ad list, and they cannot blackhole Windows or Google names."
   ],
-  "date": "2026-11-24",
-  "sha256": "9a796fbe0af455596a3064a2c81bcf9bf878e6c723f3fb7aa369657a3381233f",
-  "url": "https://github.com/stelios2610/UPDATE-FGUARD/releases/download/v1.0.46/fguard-1.0.46.zip",
-  "version": "1.0.46"
+  "date": "2026-11-29",
+  "sha256": "0c102d62250281b41164fcd145c0e654c059c1b8772c89892bd8196e5053754d",
+  "url": "https://github.com/stelios2610/UPDATE-FGUARD/releases/download/v1.0.47/fguard-1.0.47.zip",
+  "version": "1.0.47"
 }
