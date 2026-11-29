@@ -13,10 +13,11 @@
     "HTTPS inspection leaves private networks and site-to-site alone, and the certificate it creates can actually sign sites.",
     "Signature IPS does not queue RDP or tunnel traffic, and signature rules stay on alert unless drop is chosen.",
     "URL categories no longer include the ad list, and they cannot blackhole Windows or Google names.",
-    "Mail and printers stay off the inspection queue, in both directions, the same way RDP does."
+    "Mail and printers stay off the inspection queue, in both directions, the same way RDP does.",
+    "HTTPS inspection follows firewall policy: only public internet is decrypted, exempt names keep their own certificate, and a failure passes the real connection through."
   ],
   "date": "2026-11-29",
-  "sha256": "29958fc95a08e0da1744e701e875b0eb99972d1450511adfa55b15e47192bdba",
-  "url": "https://github.com/stelios2610/UPDATE-FGUARD/releases/download/v1.0.48/fguard-1.0.48.zip",
-  "version": "1.0.48"
+  "sha256": "8f2e70845d025cb9f634eb149b47edcc02b1b0cfd4c848d177faea222c45c708",
+  "url": "https://github.com/stelios2610/UPDATE-FGUARD/releases/download/v1.0.49/fguard-1.0.49.zip",
+  "version": "1.0.49"
 }
