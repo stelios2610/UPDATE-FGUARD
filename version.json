@@ -1,12 +1,12 @@
 {
   "changelog": [
-    "A phone on the main LAN can no longer skip the firewall certificate over IPv6 or HTTP/3. Public HTTPS is shown the firewall certificate. Google, Microsoft, Apple, the banks, and the guest network keep the real certificate.",
+    "HTTPS from every private address is inspected, whichever network port it arrives on. IPv6 and HTTP/3 can no longer keep the site certificate. Google, Microsoft, Apple, the banks, and a separate guest network keep the real certificate.",
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection.",
     "The inspection certificate is a real CA. A camera and the phone that opens its app can be excluded by address.",
     "URL categories no longer include the ad list, and they cannot blackhole Windows or Google names. Signature rules stay on alert unless drop is chosen."
   ],
   "date": "2026-11-29",
-  "sha256": "67ae39730e7dc8d146e5c6b380a561031f5d56be2ce59008148f475706144287",
-  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.58.zip",
-  "version": "1.0.58"
+  "sha256": "3b4d73740c04b013b47a258c73ef3a549c3977d32e9860b61db53b0863476fd8",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.59.zip",
+  "version": "1.0.59"
 }
