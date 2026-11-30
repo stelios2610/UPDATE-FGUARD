@@ -1,12 +1,12 @@
 {
   "changelog": [
-    "HTTPS from every private address is inspected, whichever network port it arrives on. IPv6 and HTTP/3 can no longer keep the site certificate. Google, Microsoft, Apple, the banks, and a separate guest network keep the real certificate.",
+    "Web Filter categories for social, anonymizers, and peer-to-peer are blocked by name during HTTPS inspection. Serious Suricata rules drop, and a downloaded file is scanned before the browser saves it.",
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection.",
     "The inspection certificate is a real CA. A camera and the phone that opens its app can be excluded by address.",
     "URL categories no longer include the ad list, and they cannot blackhole Windows or Google names. Signature rules stay on alert unless drop is chosen."
   ],
   "date": "2026-11-29",
-  "sha256": "3b4d73740c04b013b47a258c73ef3a549c3977d32e9860b61db53b0863476fd8",
-  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.59.zip",
-  "version": "1.0.59"
+  "sha256": "5df5a972ffbc7c4f4389d682069be4a56b3a21662d2b526a9289471064cb8554",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.60.zip",
+  "version": "1.0.60"
 }
