@@ -1,7 +1,7 @@
 {
   "changelog": [
-    "Fresh install now pulls AegisGuard main, so a new box starts on the current release instead of the old test-fguard main tree.",
     "OTA packages now include the full runtime root files so the web service keeps starting after an update. This hotfix follows the dashboard release.",
+    "Fresh install pulls AegisGuard main, so a new box starts on the current release instead of the old test-fguard main tree.",
     "Dashboard is a FireWatch-style analyst view. Bandwidth over time, events by hour, action mix, threat severity, top talkers, destinations, and rules refresh while the page is open.",
     "Email alerts work from Settings. Test Email uses the SMTP fields on that page. CRITICAL and HIGH IPS threats, DDoS blocks, and optional auth failures can send mail when Email Alerts is enabled.",
     "Traffic has IPS exempt ports. Add a custom TCP port there so a DNAT service, such as an admin panel on 8444, skips Suricata and the address block. Built-in mail ports stay exempt. After this update, add 8444 once if you use that panel.",
@@ -12,7 +12,7 @@
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection."
   ],
   "date": "2026-12-08",
-  "sha256": "0844f6a1840da89d667f591ff98b19c69c66ec355f0b5a3da6a9c5739aaa34ad",
-  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.70.zip",
-  "version": "1.0.70"
+  "sha256": "bc72259680e5904fecc4405968545c7e30512b5ca67d2bd7b8a6fd5167883fa3",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.69.zip",
+  "version": "1.0.69"
 }
