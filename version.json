@@ -1,5 +1,6 @@
 {
   "changelog": [
+    "Fresh install now pulls AegisGuard main, so a new box starts on the current release instead of the old test-fguard main tree.",
     "OTA packages now include the full runtime root files so the web service keeps starting after an update. This hotfix follows the dashboard release.",
     "Dashboard is a FireWatch-style analyst view. Bandwidth over time, events by hour, action mix, threat severity, top talkers, destinations, and rules refresh while the page is open.",
     "Email alerts work from Settings. Test Email uses the SMTP fields on that page. CRITICAL and HIGH IPS threats, DDoS blocks, and optional auth failures can send mail when Email Alerts is enabled.",
@@ -11,7 +12,7 @@
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection."
   ],
   "date": "2026-12-08",
-  "sha256": "2108b82bdfa8b3fc3e8c72427e62348ba0337007d94a7a2c00cc93b0e4b7a31d",
-  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.69.zip",
-  "version": "1.0.69"
+  "sha256": "0844f6a1840da89d667f591ff98b19c69c66ec355f0b5a3da6a9c5739aaa34ad",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.70.zip",
+  "version": "1.0.70"
 }
