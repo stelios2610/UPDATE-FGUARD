@@ -17,7 +17,7 @@
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection."
   ],
   "date": "2026-12-09",
-  "sha256": "4cc3154b3872b23becd96e60610ecc0d4eb815ba421a776cd43c5696bab8e514",
-  "url": "https://raw.githubusercontent.com/stelios2610/Updates-FGUARD/main/fguard-1.0.72.zip",
+  "sha256": "58e380d592e3efaa64461f0fb59116e89a6566fb559e38d8571d2510e3193ad0",
+  "url": "https://raw.githubusercontent.com/stelios2610/AegisGuard/main/fguard-1.0.72.zip",
   "version": "1.0.72"
 }
