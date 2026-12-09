@@ -1,5 +1,6 @@
 {
   "changelog": [
+    "HA can clone the master like WatchGuard. Apply/Start on MASTER turns on full policy sync, pushes rules/NAT/groups/traffic settings to the backup, and starts session sync when conntrackd is available. The backup keeps its own role, password, and license.",
     "HA no longer goes FAULT when the box runs as aegisguard instead of fguard. Keepalived accepts either unit, and Apply/Start rewrites the check.",
     "OTA packages now include the full runtime root files so the web service keeps starting after an update. This hotfix follows the dashboard release.",
     "Fresh install pulls AegisGuard main, so a new box starts on the current release instead of the old test-fguard main tree.",
@@ -12,8 +13,8 @@
     "Web Filter categories for social, anonymizers, and peer-to-peer are blocked by name during HTTPS inspection. Serious Suricata rules drop, and a downloaded file is scanned before the browser saves it.",
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection."
   ],
-  "date": "2026-12-08",
-  "sha256": "284289d6754c3160337a0fff9cd40947fdebcded62dd6138f093202479411d6b",
-  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.70.zip",
-  "version": "1.0.70"
+  "date": "2026-12-09",
+  "sha256": "d2200af4cf8115550a934b4dc30d5a1a2164821e447639c7737880388e8b380c",
+  "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.71.zip",
+  "version": "1.0.71"
 }
