@@ -1,6 +1,7 @@
 {
   "changelog": [
     "HA can clone the master like WatchGuard. Apply/Start on MASTER turns on full policy sync, pushes rules/NAT/groups/traffic settings to the backup, and starts session sync when conntrackd is available. The backup keeps its own role, password, and license.",
+    "On HA Save, the master reads the backup SSH host key from the Peer IP automatically. You no longer paste ssh-keyscan output by hand.",
     "HA no longer goes FAULT when the box runs as aegisguard instead of fguard. Keepalived accepts either unit, and Apply/Start rewrites the check.",
     "OTA packages now include the full runtime root files so the web service keeps starting after an update. This hotfix follows the dashboard release.",
     "Fresh install pulls AegisGuard main, so a new box starts on the current release instead of the old test-fguard main tree.",
@@ -14,7 +15,7 @@
     "Microsoft, Apple, Google, the banks, private networks, mail, printers, RDP, and site-to-site keep their own connection."
   ],
   "date": "2026-12-09",
-  "sha256": "d2200af4cf8115550a934b4dc30d5a1a2164821e447639c7737880388e8b380c",
+  "sha256": "3fa55eb08f14abaf992f06118a36e50324d64e03b8cc2ec257a3b54e90e2450e",
   "url": "https://raw.githubusercontent.com/stelios2610/UPDATE-FGUARD/main/fguard-1.0.71.zip",
   "version": "1.0.71"
 }
