@@ -1,0 +1,54 @@
+# Database
+firewall.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# Build artifacts
+build/iso-work/
+build/*.iso
+build/*.iso.new
+build/build.log
+
+# VPN keys/configs (sensitive)
+pki/
+vpn-configs/
+ssl-vpn-server.conf
+*.key
+*.ovpn
+
+# Logs
+*.log
+
+# Server-specific debug/fix/diagnostic scripts (never commit these)
+check_*.py
+fix_*.py
+fix_*.sh
+diagnose*.py
+deploy*.py
+diag_*.py
+monitor_*.py
+run_install*.py
+save_*.py
+setup_vpn*.py
+vpn_clean*.py
+pentest*.py
+test_auth*.py
+fw_test*.py
+get_server*.py
+protect*.py
+ipsec_*.py
+close_wan*.py
+licenses.csv
+
+# License signing key. The public key ships in core/license_manager.py.
+# The private key lives in the issuer's home directory, never in this repo.
+license-private.pem
+license-public.pem
+build/initial-root-password.txt
+*.initial-password.txt
