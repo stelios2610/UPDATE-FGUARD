@@ -1,6 +1,6 @@
 {
   "changelog": [
-    "Complete update: HA WAN VIP + SSL VIP fix + DNAT/mail on failover. Standalone firewall unchanged \u2014 cluster features only when HA is enabled.",
+    "Complete update: HA WAN VIP + SSL VIP + DNAT/mail on failover. Standalone firewall unchanged \u2014 cluster features only when HA is enabled.",
     "BACKUP keeps WAN VIP; HA sync shares LAN/WAN VIP and auth without changing role.",
     "SSL VPN over WAN VIP uses multihome only with HA WAN VIP (ISP NAT was dropping SSL replies; mail DNAT already worked).",
     "MASTER promote re-applies firewall + DNAT so mail and other forwards keep working after failover.",
@@ -12,7 +12,7 @@
     "Dashboard analyst view, email alerts, IPS exempt ports, Outgoing policy, service bypass."
   ],
   "date": "2026-12-09",
-  "sha256": "28aa18babb3eb2ddb2a2d65648580f9dade233425cfe20773d6d8410eb9b3fbe",
-  "url": "https://cdn.jsdelivr.net/gh/stelios2610/AegisGuard@main/fguard-1.0.91.zip",
-  "version": "1.0.91"
+  "sha256": "9dcae570441ae15488dcb4c780004661a93b7e7b9afc0ed7334e2bf0be10aa42",
+  "url": "https://cdn.jsdelivr.net/gh/stelios2610/AegisGuard@main/fguard-1.0.89.zip",
+  "version": "1.0.89"
 }
