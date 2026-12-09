@@ -1,5 +1,6 @@
 {
   "changelog": [
+    "SSL VPN multihome / VIP INPUT allow run only when HA is enabled with a WAN VIP \u2014 a standalone firewall keeps normal OpenVPN behavior.",
     "SSL VPN over WAN VIP: OpenVPN uses multihome so replies leave from the VIP (mail DNAT worked; SSL replies from the node WAN IP were dropped by the ISP NAT).",
     "HA Apply / MASTER promote refreshes SSL VPN and opens the SSL port on WAN INPUT.",
     "All HA WAN VIP fixes: BACKUP keeps WAN VIP, shared VIP sync, WAN listen ports, DNAT re-apply on failover.",
@@ -29,7 +30,7 @@
     "A firewall rule can leave one device out of Web Filter, Application Control, or both."
   ],
   "date": "2026-12-09",
-  "sha256": "b59a9da45d4ecbe6279c48fe49ea7307b487e7af8e15fde9a5f37a3ec374c432",
-  "url": "https://cdn.jsdelivr.net/gh/stelios2610/AegisGuard@main/fguard-1.0.89.zip",
-  "version": "1.0.89"
+  "sha256": "44523cde9a26d38fb819c7b0587f5ad7eecc8f88b2e01807c86d7186a1de2d23",
+  "url": "https://cdn.jsdelivr.net/gh/stelios2610/AegisGuard@main/fguard-1.0.90.zip",
+  "version": "1.0.90"
 }
